@@ -119,7 +119,7 @@
     "type": "module",
     "author": "冷曦",
     "description": "AI 开发助手，提供 Web 工作台、插件开发和支持 HTTP/HTTPS 的外部 AI 接入",
-    "version": "2.1.3",
+    "version": "2.1.4",
     "version_source": "ai_dev/main.py",
     "category": "开发",
     "github": "https://github.com/ElainaCore/Elainabot_v2-modules",
