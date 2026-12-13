@@ -16,22 +16,6 @@
     ]
   },
   {
-    "name": "AI开发插件",
-    "type": "complete",
-    "author": "冷曦",
-    "description": "接入中央 AI LLM 自主开发插件，支持后台任务与断线恢复",
-    "version": "1.2.9",
-    "category": "工具",
-    "github": "https://github.com/lengxi-root/elaina-plugins-lengxi",
-    "branch": "main",
-    "path": "ai_dev",
-    "tags": [
-      "AI",
-      "开发",
-      "工具"
-    ]
-  },
-  {
     "name": "腾讯频道(新)",
     "type": "complete",
     "author": "ElainaBot",
