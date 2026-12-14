@@ -4,7 +4,7 @@
     "type": "module",
     "author": "ElainaBot",
     "description": "统一图床上传，用于markdown图片链接发送",
-    "version": "2.3.0",
+    "version": "2.4.1",
     "version_source": "modules/image_hosting/main.py",
     "category": "服务",
     "github": "https://github.com/ElainaCore/ElainaBot_v2",
@@ -129,6 +129,24 @@
       "AI",
       "开发助手",
       "外部接入"
+    ]
+  },
+  {
+    "name": "bot_api_tool",
+    "type": "module",
+    "author": "ElainaBot",
+    "description": "机器人接口工具，支持查阅 QQ 开放平台接口和框架接口，调试、保存和复用请求",
+    "version": "1.2.0",
+    "version_source": "bot_api_tool/main.py",
+    "category": "开发",
+    "github": "https://github.com/ElainaCore/Elainabot_v2-modules",
+    "branch": "main",
+    "path": "bot_api_tool",
+    "tags": [
+      "QQ机器人",
+      "开放平台",
+      "OpenAPI",
+      "接口调试"
     ]
   }
 ]
