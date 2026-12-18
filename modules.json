@@ -136,7 +136,7 @@
     "type": "module",
     "author": "ElainaBot",
     "description": "机器人接口工具，支持查阅 QQ 开放平台接口和框架接口，调试、保存和复用请求",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "version_source": "bot_api_tool/main.py",
     "category": "开发",
     "github": "https://github.com/ElainaCore/Elainabot_v2-modules",
