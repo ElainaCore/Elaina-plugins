@@ -292,7 +292,7 @@
     "type": "complete",
     "author": "MortalCat",
     "description": "一个适用于ElainaBot的GScore适配器",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "category": "适配器",
     "github": "https://github.com/xiowo/elainabot_gscore_adapter",
     "branch": "main",
