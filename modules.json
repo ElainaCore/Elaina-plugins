@@ -116,10 +116,11 @@
   },
   {
     "name": "ai_dev",
+    "display_name": "AI开发与框架管理",
     "type": "module",
     "author": "冷曦",
-    "description": "AI 开发助手，提供 Web 工作台、插件开发和支持 HTTP/HTTPS 的外部 AI 接入",
-    "version": "2.1.5",
+    "description": "AI开发与框架管理，支持开发、测试和安装插件，管理框架配置，可接入自己的Agent。",
+    "version": "2.10.0",
     "version_source": "ai_dev/main.py",
     "category": "开发",
     "github": "https://github.com/ElainaCore/Elainabot_v2-modules",
@@ -127,8 +128,11 @@
     "path": "ai_dev",
     "tags": [
       "AI",
-      "开发助手",
-      "外部接入"
+      "插件开发",
+      "框架管理",
+      "外部连接",
+      "WebSocket",
+      "MCP"
     ]
   },
   {
