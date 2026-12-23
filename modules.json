@@ -120,7 +120,7 @@
     "type": "module",
     "author": "冷曦",
     "description": "AI开发与框架管理，支持开发、测试和安装插件，管理框架配置，可接入自己的Agent。",
-    "version": "2.10.0",
+    "version": "2.10.1",
     "version_source": "ai_dev/main.py",
     "category": "开发",
     "github": "https://github.com/ElainaCore/Elainabot_v2-modules",
