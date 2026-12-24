@@ -4,7 +4,7 @@
     "type": "module",
     "author": "ElainaBot",
     "description": "统一图床上传，用于markdown图片链接发送",
-    "version": "2.4.1",
+    "version": "2.5.0",
     "version_source": "modules/image_hosting/main.py",
     "category": "服务",
     "github": "https://github.com/ElainaCore/ElainaBot_v2",
