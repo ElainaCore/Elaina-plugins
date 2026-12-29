@@ -611,5 +611,57 @@
       "扫码登录",
       "娱乐"
     ]
+  },
+  {
+    "name": "人生模拟器",
+    "type": "complete",
+    "author": "xheil",
+    "description": "绑定年龄/性别/婚姻/学历/技能/工作/存款/家境，互动式推演未来社会变化与人生抉择",
+    "version": "5.0.0",
+    "category": "娱乐",
+    "github": "https://github.com/xheil/elaina-plugins-xheil",
+    "branch": "main",
+    "path": "人生模拟器",
+    "tags": [
+      "娱乐",
+      "模拟",
+      "人生",
+      "互动"
+    ]
+  },
+  {
+    "name": "Webhook通知",
+    "type": "complete",
+    "author": "xheil",
+    "description": "带 token 的公网 Webhook 入口，把呆呆面板等外部服务的通知转发到 QQ 群/私聊",
+    "version": "1.0.0",
+    "category": "工具",
+    "github": "https://github.com/xheil/elaina-plugins-xheil",
+    "branch": "main",
+    "path": "Webhook通知",
+    "tags": [
+      "工具",
+      "Webhook",
+      "通知",
+      "推送"
+    ]
+  },
+  {
+    "name": "紫微斗数",
+    "type": "complete",
+    "author": "xheil",
+    "description": "紫微斗数排盘：真太阳时校正、十二宫、四化、格局、大限、合婚与 AI 解读（需部署排盘引擎）",
+    "version": "1.1.0",
+    "category": "娱乐",
+    "github": "https://github.com/xheil/elaina-plugins-xheil",
+    "branch": "main",
+    "path": "紫微斗数",
+    "tags": [
+      "娱乐",
+      "紫微斗数",
+      "排盘",
+      "合婚",
+      "算命"
+    ]
   }
 ]
