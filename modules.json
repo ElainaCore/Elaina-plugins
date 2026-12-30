@@ -1,6 +1,7 @@
 [
   {
     "name": "image_hosting",
+    "display_name": "图床服务",
     "type": "module",
     "author": "ElainaBot",
     "description": "统一图床上传，用于markdown图片链接发送",
@@ -17,6 +18,7 @@
   },
   {
     "name": "sdktool",
+    "display_name": "SDK工具",
     "type": "module",
     "author": "ElainaBot",
     "description": "在 Python 主框架中运行基于 JavaScript SDK 的独立进程插件",
@@ -33,6 +35,7 @@
   },
   {
     "name": "datastore",
+    "display_name": "数据存储引擎",
     "type": "module",
     "author": "ElainaBot",
     "description": "MySQL + Redis 统一数据存储模块, 异步连接池与完整 CRUD / 缓存操作",
@@ -49,6 +52,7 @@
   },
   {
     "name": "renderer",
+    "display_name": "渲染引擎",
     "type": "module",
     "author": "ElainaBot",
     "description": "渲染引擎: PIL 子进程渲染池 + Playwright 浏览器渲染统一管理, 全局共享按需启停",
@@ -66,6 +70,7 @@
   },
   {
     "name": "onebot_adapter",
+    "display_name": "OneBot 适配器",
     "type": "module",
     "author": "Elaina",
     "description": "OneBot 11 协议适配器, 将消息/事件推送到外部机器人框架",
@@ -82,6 +87,7 @@
   },
   {
     "name": "ai_llm",
+    "display_name": "AI LLM 服务",
     "type": "module",
     "author": "ElainaBot",
     "description": "统一管理 OpenAI 兼容接口、模型优先级、自动故障切换、模型工具、插件 Agent、MCP、Skills 和计划任务",
@@ -100,6 +106,7 @@
   },
   {
     "name": "group_tools",
+    "display_name": "审核策略与素材管理",
     "type": "module",
     "author": "独弈",
     "description": "入群自动审批策略管理与 Markdown 图片素材上传、列表、删除",
@@ -137,6 +144,7 @@
   },
   {
     "name": "bot_api_tool",
+    "display_name": "机器人接口工具",
     "type": "module",
     "author": "ElainaBot",
     "description": "机器人接口工具，支持查阅 QQ 开放平台接口和框架接口，调试、保存和复用请求",
