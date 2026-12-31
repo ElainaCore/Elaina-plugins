@@ -160,5 +160,21 @@
       "OpenAPI",
       "接口调试"
     ]
+  },
+  {
+    "name": "channel_adapter",
+    "display_name": "频道适配模块",
+    "type": "module",
+    "author": "独弈",
+    "description": "QQ 频道全量管理接口与事件适配：子频道、成员、身份组、权限、发言、精华、论坛、审核与图片",
+    "version": "1.0.0",
+    "category": "频道",
+    "github": "https://github.com/linxi-root/elaina-modules",
+    "branch": "main",
+    "path": "channel_adapter",
+    "tags": [
+      "适配器",
+      "频道"
+    ]
   }
 ]
