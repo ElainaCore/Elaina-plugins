@@ -245,7 +245,7 @@
     "type": "complete",
     "author": "冷曦",
     "description": "向全量群或好友主动推送指定消息",
-    "version": "2.1.7",
+    "version": "2.2.0",
     "auto_update_version": false,
     "category": "工具",
     "github": "https://github.com/lengxi-root/elaina-plugins-lengxi",
